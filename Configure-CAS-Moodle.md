@@ -2,7 +2,7 @@
 
 * Bước 1: Đăng nhập vào tài khoản quản trị
 
-![Ảnh 01](https://drive.google.com/open?id=0B4lE8wDguW1QRjdwcmVJV1ZJZHc&authuser=0)
+![](https://drive.google.com/drive/#folders/0B4lE8wDguW1QfmswdmROZlFiYmVLd2xndXFqTVBkcEphNXRBenB5a25HbUJISVJuRnNjR1U/0B4lE8wDguW1QfnpjSUFuUU5Wd3g3b2ZaRVZSOE5YSklXMlFMV0pOMTM3Ymh0UDFicXpWa00)
 
 <center>Hình 1. Quản lý chứng thực trong MOODLE</center>
 
