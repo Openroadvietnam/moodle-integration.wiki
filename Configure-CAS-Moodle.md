@@ -1,7 +1,9 @@
 # Hướng dẫn thiết lập CAS và LDAP trên MOODLE
 
 * Bước 1: Đăng nhập vào tài khoản quản trị
-![](https://drive.google.com/open?id=0B4lE8wDguW1QRjdwcmVJV1ZJZHc&authuser=0)
+
+[https://drive.google.com/open?id=0B4lE8wDguW1QRjdwcmVJV1ZJZHc&authuser=0](https://drive.google.com/open?id=0B4lE8wDguW1QRjdwcmVJV1ZJZHc&authuser=0)
+
 <center>Hình 1. Quản lý chứng thực trong MOODLE</center>
 
 * Bước 2: Vào khối “Quản trị hệ thống” hoặc “Thiết lập”, chọn “Module” -> “Chứng thực” -> “Quản lý chứng thực”
