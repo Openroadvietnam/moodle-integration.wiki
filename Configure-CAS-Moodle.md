@@ -2,7 +2,7 @@
 
 * Bước 1: Đăng nhập vào tài khoản quản trị
 
-![](http://www.mediafire.com/view/me9re0ls4jv6cl4/cas-moodle-0.PNG)
+![](http://www.moodlevn.esy.es/wp-content/uploads/2015/02/cas-moodle-0.png)
 
 <center>Hình 1. Quản lý chứng thực trong MOODLE</center>
 
