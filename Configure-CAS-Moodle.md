@@ -1,23 +1,23 @@
 # Hướng dẫn thiết lập CAS và LDAP trên MOODLE
 
- ## Bước 1: Đăng nhập vào tài khoản quản trị
+###  Bước 1: Đăng nhập vào tài khoản quản trị
 
 ![](http://www.moodlevn.esy.es/wp-content/uploads/2015/02/cas-moodle-0.png)
 
 <center>Hình 1. Quản lý chứng thực trong MOODLE</center>
 
- ## Bước 2: Vào khối “Quản trị hệ thống” hoặc “Thiết lập”, chọn “Module” -> “Chứng thực” -> “Quản lý chứng thực”
+### Bước 2: Vào khối “Quản trị hệ thống” hoặc “Thiết lập”, chọn “Module” -> “Chứng thực” -> “Quản lý chứng thực”
 
 ![](http://www.moodlevn.esy.es/wp-content/uploads/2015/02/cas-moodle-1.png)
 
 <center>Hình 2. Mở chế độ xác thực bằng CAS trong MOODLE</center>
-## Bước 3: Mở chế độ xác thực bằng CAS bằng cách nháy đúp vào hình ![](http://www.moodlevn.esy.es/wp-content/uploads/2015/02/Capture.png) trong dòng “CAS server (SSO)”.
-##  Bước 4: Chọn “Thiết lập” để cấu hình máy chủ CAS.
+### Bước 3: Mở chế độ xác thực bằng CAS bằng cách nháy đúp vào hình ![](http://www.moodlevn.esy.es/wp-content/uploads/2015/02/Capture.png) trong dòng “CAS server (SSO)”.
+### Bước 4: Chọn “Thiết lập” để cấu hình máy chủ CAS.
 
 ![](http://www.moodlevn.esy.es/wp-content/uploads/2015/02/cas-moodle.png)
 
 <center>Hình 3. Cấu hình máy chủ CAS</center>
-## Bước 5: Điền các thông tin cần thiết:
+### Bước 5: Điền các thông tin cần thiết:
 
 + Tên máy chủ: Địa chỉ của máy chủ
 
@@ -35,7 +35,7 @@
 
 <center>Hình 4. Thiết lập máy chủ LDAP</center>
 
-## Bước 6: Thiết lập máy chủ LDAP: Điền cac thông tin thiết lập :
+### Bước 6: Thiết lập máy chủ LDAP: Điền cac thông tin thiết lập :
 
 + Địa chỉ URL của máy chủ
 
