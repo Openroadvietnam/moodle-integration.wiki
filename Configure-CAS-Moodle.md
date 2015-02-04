@@ -8,14 +8,14 @@
 
 * Bước 2: Vào khối “Quản trị hệ thống” hoặc “Thiết lập”, chọn “Module” -> “Chứng thực” -> “Quản lý chứng thực”
 
-[[Image:]]
+![](http://www.moodlevn.esy.es/wp-content/uploads/2015/02/cas-moodle-1.png)
 
 <center>Hình 2. Mở chế độ xác thực bằng CAS trong MOODLE</center>
 
-* Bước 3: Mở chế độ xác thực bằng CAS bằng cách nháy đúp vào hình [[Image:]] trong dòng “CAS server (SSO)”.
+* Bước 3: Mở chế độ xác thực bằng CAS bằng cách nháy đúp vào hình ![](http://www.moodlevn.esy.es/wp-content/uploads/2015/02/Capture.png) trong dòng “CAS server (SSO)”.
 * Bước 4: Chọn “Thiết lập” để cấu hình máy chủ CAS.
 
-[[Image:]]
+![](http://www.moodlevn.esy.es/wp-content/uploads/2015/02/cas-moodle.png)
 
 <center>Hình 3. Cấu hình máy chủ CAS</center>
 
@@ -33,7 +33,7 @@
 
 + Sử dụng nhiều phương thức xác thực: Chọn “Có” để cho phép người dùng đăng nhập vào MOODLE bằng cách sử dụng nhiều phương thức xác thực khác nhau.
 
-[[Image:]]
+![](http://www.moodlevn.esy.es/wp-content/uploads/2015/02/ldap-moodle.png)
 
 <center>Hình 4. Thiết lập máy chủ LDAP</center>
 
@@ -49,17 +49,17 @@
 
 + Kích thước trang: Mặc định là 250
 
-[[Image:]]
+![](http://www.moodlevn.esy.es/wp-content/uploads/2015/02/ldap-moodle-2.png)
 
 <center>Hình 5. Thiết lập tra cứu người dùng</center>
 
 + Mục các thiết lập tra cứu người dùng: Kiểu người dùng chọn mặc định, Ngữ cảnh(Contexts): Danh sách các ngữ cảnh mà ở đó những người sử dụng được xác định. Ngăn cách các ngữ cảnh khác nhau bởi dấu ';'. Ví dụ : 'ou=users,o=org; ou=others,o=org'.
 
-[[Image:]]
+![](http://www.moodlevn.esy.es/wp-content/uploads/2015/02/ldap-moodle-3.png)
 
 <center>Hình 6. Thiết lập giáo viên biên soạn và đoạn mã đồng bộ hóa cron</center>
 
-[[Image:]]
+![](http://www.moodlevn.esy.es/wp-content/uploads/2015/02/ldap-moodle-4.png)
 
 <center>Hình 7. Bản đồ hóa dữ liệu</center>
 
