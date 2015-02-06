@@ -2,6 +2,10 @@
 
 ###  Bước 1: Đăng nhập vào tài khoản quản trị
 
+Vào menu: Quản trị hệ thống ► Module  ► Chứng thực  ► Quản lí chứng thực
+
+Kích hoạt plugin: CAS server (SSO)
+
 ![](http://www.moodlevn.esy.es/wp-content/uploads/2015/02/cas-moodle-0.png)
 
 <center>Hình 1. Quản lý chứng thực trong MOODLE</center>
